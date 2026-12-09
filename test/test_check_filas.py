@@ -1,6 +1,6 @@
 import pytest
-from src.checkFilas import checkFilas
-import casosTest.casosTestSudoku as casosTest
+from src.are_rows_valid import are_rows_valid as checkFilas
+import casos_test.casos_test_sudoku as casosTest
 
 
 @pytest.mark.filas_validas

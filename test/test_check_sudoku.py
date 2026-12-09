@@ -1,6 +1,6 @@
 import pytest
-from src.checkSudoku import checkSudoku
-import casosTest.casosTestSudoku as casosTest
+from src.check_sudoku import checkSudoku
+import casos_test.casos_test_sudoku as casosTest
 
 
 @pytest.mark.parametrize(

@@ -1,6 +1,6 @@
 import pytest
-from src.checkNumerosValidos import checkNumerosValidos
-import casosTest.casosTestSudoku as casosTest
+from src.are_elements_integers import are_elements_integers as checkNumerosValidos
+import casos_test.casos_test_sudoku as casosTest
 
 
 @pytest.mark.numeros_validos

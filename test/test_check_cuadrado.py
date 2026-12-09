@@ -1,6 +1,6 @@
 import pytest
-from src.checkCuadrado import checkCuadrado
-import casosTest.casosTestSudoku as casosTest
+from src.is_square_matrix import is_square_matrix as checkCuadrado
+import casos_test.casos_test_sudoku as casosTest
 
 
 @pytest.mark.es_cuadrado

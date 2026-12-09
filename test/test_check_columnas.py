@@ -1,6 +1,6 @@
 import pytest
-from src.checkColumnas import checkColumnas
-import casosTest.casosTestSudoku as casosTest
+from src.are_columns_valid import are_columns_valid as checkColumnas
+import casos_test.casos_test_sudoku as casosTest
 
 
 @pytest.mark.columnas_validas
