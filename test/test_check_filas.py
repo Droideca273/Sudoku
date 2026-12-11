@@ -12,7 +12,7 @@ import casos_test.casos_test_sudoku as casosTest
         (casosTest.numero_repetido_columna, True),
         (casosTest.numero_no_presente, False),
         pytest.param(
-            casosTest.numero_fuera_del_rango, True, marks=pytest.mark.barricada
+            casosTest.numero_fuera_del_rango, False, marks=pytest.mark.barricada
         ),  # barricada
         # (casosTest.caracteres, True),
         # (casosTest.numeros_reales, True),

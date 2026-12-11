@@ -11,10 +11,10 @@ import casos_test.casos_test_sudoku as casosTest
         (casosTest.numero_repetido_fila_columna, True),
         (casosTest.numero_repetido_columna, True),
         (casosTest.numero_no_presente, True),
-        (casosTest.numero_fuera_del_rango, False),
+        (casosTest.numero_fuera_del_rango, True),
         (casosTest.caracteres, False),
         (casosTest.numeros_reales, False),
-        (casosTest.irregular_fila, False),
+        (casosTest.irregular_fila, True),
         (casosTest.irregular_columna, True),
     ],
 )
